@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COS 107 Group Assignment</title>
+</head>
+
+<body id="top">
+    <header>
+        <h1>COS 107 HTML GROUP ASSIGNMENT</h1>
+        <p>This assignment covers some of the HTML topics we have studied so far, with short explanations and examples
+            of how they are used in webpages.</p>
+        <h3>Group Members</h3>
+        <ol>
+
+            <li>Ohakim Chinagozim Daniel — [26/0115]</li>
+            <li>Ojumoola Ibukunoluwa — [26/0721]</li>
+            <li>Ojiaku David Ikenna — [26/0241]</li>
+            <li>Ojo Joshua Oluwadarasimi — [26/0325]</li>
+            <li>Okechukwu Onyedikachi Michael — [26/0757]</li>
+            <li>Ohue-Eromonsele Anita — [26/1053]</li>
+            <li>Onochie Ebubechuckwu Emmanuel — [26/0101]</li>
+            <li>Ojulari Olatunbosun — [26/1120]</li>
+            <li>Ojiekwe-Agodi Uzochukwu — [26/2406]</li>
+        </ol>
+    </header>
+    <hr>
+    <nav>
+        <h2>Page Navigation</h2>
+        <ul>
+            <li><a href="#lists">HTML Lists</a></li>
+            <li><a href="#audio-video">Audio and Video</a></li>
+            <li><a href="#internal-linking">Internal Linking</a></li>
+            <li><a href="#tables">HTML Tables</a></li>
+            <li><a href="#forms">HTML Forms</a></li>
+            <li><a href="#semantic-tags">Semantic Tags</a></li>
+            <li><a href="#characters">HTML Characters</a></li>
+        </ul>
+    </nav>
+    <hr>
+    <main>
+        <section id="lists">
+            <h2>1. HTML Lists</h2>
+            <p>HTML lists are used to arrange related items in an organised way. The two common types are ordered lists
+                and unordered lists.</p>
+            <h3>Ordered List</h3>
+            <p>An ordered list displays items in a particular sequence, usually with numbers. It is created using the
+                <code>&lt;ol&gt;</code> element, while each item is placed inside an <code>&lt;li&gt;</code> element.
+            </p>
+            <p>It comes in this form;</p>
+            <ol>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+
+            </ol>
+            </ol>
+            <h3>Unordered List</h3>
+            <p>An unordered list displays items with bullet points. It is created using the <code>&lt;ul&gt;</code>
+                element.</p>
+            <p>It comes in this form;</p>
+            <ul>
+                <li></li>
+                <li></li>
+                <li></li>
+                <li></li>
+            </ul>
+        </section>
+        <hr>
+        <section id="audio-video">
+            <h2>2. HTML Audio and Video Elements</h2>
+            <p>The <code>&lt;audio&gt;</code> element adds sound to a webpage, while the <code>&lt;video&gt;</code>
+                element displays video files. The <code>controls</code> attribute provides buttons for playing, pausing
+                and adjusting the media.</p>
+            <h3>Audio Example</h3>
+            <audio controls src="Asake-Gratitude-(CeeNaija.com).mp3">
+            </audio>
+            <h3>Video Example</h3>
+            <video width="300" controls src="videoplayback.mp4">
+
+        </section>
+        <hr>
+        <section id="internal-linking">
+            <h2>3. Internal Linking in HTML</h2>
+            <p>Internal linking allows a user to move directly to another section of the same webpage. It is created
+                using an anchor element with an <code>href</code> value that matches the <code>id</code> of the
+                destination section.</p>
+            <p>For example, the link below takes the user to the HTML Forms section.</p>
+            <p><a href="#forms">Go to HTML Forms</a></p>
+            <p>The link uses <code>href="#forms"</code>, while the destination section has <code>id="forms"</code>. The
+                value in the link must match the ID of the section.</p>
+        </section>
+        <hr>
+        <section id="tables">
+            <h2>4. HTML Tables</h2>
+            <p>HTML tables arrange information into rows and columns. The <code>&lt;table&gt;</code> element creates the
+                table, <code>&lt;tr&gt;</code> creates a row, <code>&lt;th&gt;</code> defines a heading cell, and
+                <code>&lt;td&gt;</code> holds information in each cell.
+            </p>
+            <h3>Group Members' Information</h3>
+            <table border="1">
+                <caption>Group Members</caption>
+                <thead>
+                    <tr>
+                        <th>S/N</th>
+                        <th>Name</th>
+                        <th>Matric Number</th>
+                        <th>Department</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>5</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <hr>
+        <section id="forms">
+            <h2>5. HTML Forms</h2>
+            <p>HTML forms collect information entered by users. The <code>&lt;form&gt;</code> element can contain
+                controls such as text, password, email and date inputs, text areas and drop-down lists.</p>
+            <form action="#" method="get">
+                <p><label for="fullname">Full Name:</label><br><input type="text" id="fullname" name="fullname"
+                        placeholder="Enter your full name"></p>
+                <p><label for="password">Password:</label><br><input type="password" id="password" name="password"></p>
+                <p><label for="email">Email Address:</label><br><input type="email" id="email" name="email"
+                        placeholder="Enter your email"></p>
+                <p><label for="dob">Date:</label><br><input type="date" id="dob" name="dob"></p>
+                <p><label for="message">Text Area:</label><br><textarea id="message" name="message" rows="5" cols="35"
+                        placeholder="Write your message here"></textarea></p>
+                <p>
+                    <label for="department">Select Department:</label><br>
+                    <select id="department" name="department">
+                        <option value="">-- Choose a department --</option>
+                        <option value="software engineering">Software Engineering</option>
+                        <option value="computer science">Computer Science</option>
+                        <option value="cyber security">Cyber Security</option>
+                        <option value="information technology">Information Technology</option>
+                    </select>
+                </p>
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </form>
+        </section>
+        <hr>
+        <section id="semantic-tags">
+            <h2>6. HTML Semantic Tags</h2>
+            <p>Semantic tags are HTML elements that describe the purpose of the content they contain. They give
+                meaningful names to different parts of a webpage and make its structure easier to understand.</p>
+            <h3>Common Semantic Tags</h3>
+            <ul>
+                <li><code>&lt;header&gt;</code> — represents the introductory part of a page or section.</li>
+                <li><code>&lt;nav&gt;</code> — contains links used to navigate the webpage.</li>
+                <li><code>&lt;main&gt;</code> — contains the main content of the page.</li>
+                <li><code>&lt;section&gt;</code> — groups related content together.</li>
+                <li><code>&lt;article&gt;</code> — contains independent or self-contained content.</li>
+                <li><code>&lt;footer&gt;</code> — contains closing information about a page or section.</li>
+            </ul>
+            <p>These tags are used throughout this document to give each part of the webpage a clear purpose.</p>
+        </section>
+        <hr>
+        <section id="characters">
+            <h2>7. HTML Characters and Entities</h2>
+            <p>HTML entities are codes used to display special characters and symbols. They are useful when a character
+                has a special meaning in HTML or when a symbol is not easily typed using the keyboard.</p>
+            <ul>
+                <li>Less than: <code>&amp;lt;</code> displays &lt;</li>
+                <li>Greater than: <code>&amp;gt;</code> displays &gt;</li>
+                <li>Ampersand: <code>&amp;amp;</code> displays &amp;</li>
+                <li>Copyright: <code>&amp;copy;</code> displays &copy;</li>
+                <li>Registered trademark: <code>&amp;reg;</code> displays &reg;</li>
+                <li>Trademark: <code>&amp;trade;</code> displays &trade;</li>
+                <li>Naira: <code>&amp;#8358;</code> displays &#8358;</li>
+                <li>Dollar: <code>&amp;dollar;</code> displays &dollar;</li>
+                <li>Euro: <code>&amp;euro;</code> displays &euro;</li>
+                <li>Pound: <code>&amp;pound;</code> displays &pound;</li>
+            </ul>
+             <p> e.g : &copy; 2026 COS 107 Group 3 Assignment.</p>
+        </section>
+    </main>
+    <hr>
+    <footer>
+        <p><a href="#top">Back to top</a></p>
+    </footer>
+</body>
+
+</html>
